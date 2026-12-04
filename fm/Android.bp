@@ -1,0 +1,28 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+aidl_interface {
+    name: "vendor.qti.hardware.fm",
+    vendor_available: true,
+    srcs: ["aidl/vendor/qti/hardware/fm/*.aidl"],
+    stability: "vintf",
+    local_include_dir: "aidl",
+    backend: {
+        java: {
+            enabled: false,
+        },
+        cpp: {
+            enabled: false,
+        },
+    },
+    owner: "qti",
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+    ],
+}
