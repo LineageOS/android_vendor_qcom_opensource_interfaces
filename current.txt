@@ -1,3 +1,5 @@
 f5d65e5e02fafdf03e7ebad1fbf88bf43cae81dac99a39a92b9207b9d66141e0 vendor.qti.hardware.fm@1.0::types
 aad0ce93c565abeab8c5a1c578ce10367ddd4a84c9f2ceb8d9610578eb506a5d vendor.qti.hardware.fm@1.0::IFmHci
 9e760cabee8cf99f47a8871414ad6b40a7c8a85ae2c717b75ece29fd7704177c vendor.qti.hardware.fm@1.0::IFmHciCallbacks
+b04e6e64ea562f3960939769b757f1983b39c613843ab7d44190d7e78466bf59 vendor.qti.hardware.bluetooth_sar@1.0::IBluetoothSar
+8fa8daa9a6c9024b65d8d256c11358654b71f5fc713da7e001959aeda5c682e7 vendor.qti.hardware.bluetooth_sar@1.1::IBluetoothSar

@@ -1,0 +1,10 @@
+/*
+ * SPDX-FileCopyrightText: The LineageOS Project
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+package vendor.qti.hardware.bluetooth_sar@1.0;
+
+interface IBluetoothSar {
+    oneway setBluetoothTxPowerCap(int8_t cap);
+};
