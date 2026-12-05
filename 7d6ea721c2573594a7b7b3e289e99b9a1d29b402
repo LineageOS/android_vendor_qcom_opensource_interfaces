@@ -16,6 +16,24 @@
       "message": "Should be moved down to fm folder, see Iba014f61a6e7a79148b511f6997d0197128459d6",
       "revId": "7d6ea721c2573594a7b7b3e289e99b9a1d29b402",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc18561f_3e64ce2c",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-12-05T10:15:28Z",
+      "side": 1,
+      "message": "well, since I can\u0027t use vendor.qti.hardware.fm name for hidl_package_root because it conflicts with AIDL intf, I just put it in the root. I don\u0027t think it makes sense to declare generic vendor.qti.hardware in ./fm.",
+      "parentUuid": "611b66fb_16ded6f5",
+      "revId": "7d6ea721c2573594a7b7b3e289e99b9a1d29b402",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
