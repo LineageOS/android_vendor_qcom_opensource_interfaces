@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "611b66fb_16ded6f5",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-05T10:13:26Z",
+      "side": 1,
+      "message": "Should be moved down to fm folder, see Iba014f61a6e7a79148b511f6997d0197128459d6",
+      "revId": "7d6ea721c2573594a7b7b3e289e99b9a1d29b402",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
