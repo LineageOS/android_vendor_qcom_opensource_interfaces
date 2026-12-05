@@ -16,6 +16,24 @@
       "message": "any point in adding this one too?",
       "revId": "f0931375368705f3c9111d1a9d2bfc8e601a02ef",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e77b4420_912e9e94",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38217
+      },
+      "writtenOn": "2026-12-05T09:20:21Z",
+      "side": 1,
+      "message": "To get rid of the bluetooth_sar interface blobs on devices that don\u0027t even have the SAR impl, since the BT HAL still links them. But if you\u0027d rather keep commits in this repo to a minimum, I\u0027ll just abandon it.",
+      "parentUuid": "635f3abc_7ce36e1e",
+      "revId": "f0931375368705f3c9111d1a9d2bfc8e601a02ef",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
