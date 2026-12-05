@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f438043_44eac9ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38217
+      },
+      "writtenOn": "2026-12-05T08:28:12Z",
+      "side": 1,
+      "message": "Depends on I53f81cd440944b653ac4459bd5026d8c070c8374 (interfaces: Add vendor.qti.hardware.fm), which adds the vendor.qti.hardware hidl_package_root used here.",
+      "revId": "c251fcca168f13d55770a59a1c99a68e098cb7d3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
